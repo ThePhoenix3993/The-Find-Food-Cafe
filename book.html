@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table | The Find Food Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <!-- GLOBAL PARALLAX BACKGROUND -->
+  <div class="global-bg-container">
+    <div class="global-bg" id="globalBg"></div>
+    <div class="global-bg-overlay"></div>
+  </div>
+
+  <div class="app-container">
+    <!-- Navigation -->
+    <nav class="nav-header">
+      <div class="nav-brand" onclick="window.location.href='./index.html'" style="cursor: pointer;">
+        THE FIND <span>FOOD CAFE</span>
+      </div>
+      <div class="nav-links">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./index.html#this-is-us" class="nav-link">This Is Us</a>
+        <span class="nav-link">Menu</span>
+        <a href="./index.html#contact" class="nav-link">Contact</a>
+        <button class="btn-gold" onclick="window.location.href='./book.html'">Book a Table</button>
+      </div>
+    </nav>
+
+    <div style="padding-top: 100px; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+      <div class="section animate-on-load" style="width: 100%; max-width: 800px; padding: 4rem 2rem;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <span class="section-tag" style="justify-content: center; text-align: center;">RESERVE</span>
+          <h2 class="section-title">Book a Table</h2>
+          <p class="section-text" style="max-width: 500px; margin: 0 auto;">
+            Join us for an unforgettable dining experience. Please fill out the details below to secure your reservation.
+          </p>
+        </div>
+
+        <form 
+          style="display: flex; flex-direction: column; gap: 1.5rem; background: rgba(18,18,18,0.5); padding: 3rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05);"
+          onsubmit="event.preventDefault(); alert('Table Booked Successfully!');"
+        >
+          <div style="display: flex; flex-direction: column; gap: 0.5rem; text-align: left;">
+            <label style="font-size: 0.9rem; color: var(--color-text-muted); font-family: 'Outfit';">Name</label>
+            <input required type="text" class="newsletter-input" placeholder="Your full name" style="margin-bottom: 0;" />
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 0.5rem; text-align: left;">
+            <label style="font-size: 0.9rem; color: var(--color-text-muted); font-family: 'Outfit';">Email Address</label>
+            <input required type="email" class="newsletter-input" placeholder="your@email.com" style="margin-bottom: 0;" />
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 0.5rem; text-align: left;">
+            <label style="font-size: 0.9rem; color: var(--color-text-muted); font-family: 'Outfit';">Phone Contact</label>
+            <input required type="tel" class="newsletter-input" placeholder="Your contact number" style="margin-bottom: 0;" />
+          </div>
+
+          <button type="submit" class="btn-gold" style="margin-top: 1rem;">
+            Confirm Booking <i data-feather="arrow-right" style="margin-left: 8px; width: 16px; height: 16px; vertical-align: middle;"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

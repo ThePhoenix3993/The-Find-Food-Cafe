@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Find Food Cafe | Modern Artisanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <!-- GLOBAL PARALLAX BACKGROUND -->
+  <div class="global-bg-container">
+    <div class="global-bg" id="globalBg"></div>
+    <div class="global-bg-overlay"></div>
+  </div>
+
+  <div class="app-container">
+    <!-- Navigation -->
+    <nav class="nav-header">
+      <div class="nav-brand" onclick="window.location.href='./index.html'" style="cursor: pointer;">
+        THE FIND <span>FOOD CAFE</span>
+      </div>
+      <div class="nav-links">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./index.html#this-is-us" class="nav-link">This Is Us</a>
+        <span class="nav-link">Menu</span>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="btn-gold" onclick="window.location.href='./book.html'">Book a Table</button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-background" id="heroBg" style="background-image: url('./public/hero.png');"></div>
+      <div class="hero-overlay"></div>
+      
+      <div class="hero-content animate-on-load">
+        <h1 class="hero-title">Culinary Perfection, <br/> Crafted Daily.</h1>
+        <p class="hero-subtitle">
+          Experience the fusion of Lucknow's rich culinary heritage with modern artisanal coffee roasting.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+          <a href="./book.html" style="text-decoration: none;"><button class="btn-gold">Book a Table</button></a>
+          <button class="btn-gold" style="border-color: transparent;">View Menu <i data-feather="arrow-right" style="margin-left: 8px; width: 16px; height: 16px; vertical-align: middle;"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- "This Is Us" Section -->
+    <section id="this-is-us" class="section" style="scroll-margin-top: 100px;">
+      <div class="section-grid fade-in-section">
+        <div class="img-wrapper">
+          <img src="./public/coffee.png" alt="Our Story Coffee" />
+        </div>
+        <div>
+          <span class="section-tag">THIS IS US</span>
+          <h2 class="section-title">A Modern Elegance <br/> Meets Industrial Warmth</h2>
+          <p class="section-text">
+            Located on Picnic Spot Rd, Pant Nagar, our space is designed to be an oasis of calm. We source single-origin beans and micro-roast them in-house, ensuring the freshest cup in town.
+          </p>
+          <p class="section-text">
+            Our 4.86-star rating reflects our uncompromising dedication to the perfect pour and premium service.
+          </p>
+          <button class="btn-gold">Read Our Story</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Eat & Drink" Section (Reversed) -->
+    <section class="section">
+      <div class="section-grid reversed fade-in-section">
+        <div class="img-wrapper">
+          <img src="./public/brunch.png" alt="Weekend Brunch" />
+        </div>
+        <div>
+          <span class="section-tag">EAT, DRINK, ENJOY</span>
+          <h2 class="section-title">The Weekend Brunch <br/> & Artisanal Pastries</h2>
+          <p class="section-text">
+            Elevate your weekends with our exclusive brunch menu. From perfectly poached eggs to daily fresh artisanal pastries, every dish is a testament to fine culinary craftsmanship.
+          </p>
+          <button class="btn-gold">Explore Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer" style="scroll-margin-top: 100px;">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="nav-brand" style="margin-bottom: 1rem;">
+            THE FIND <span>FOOD CAFE</span>
+          </div>
+          <p><i data-feather="map-pin" style="margin-right: 8px; width: 16px; height: 16px; vertical-align: text-bottom;"></i>Picnic Spot Rd, Pant Nagar, <br/><span style="margin-left: 28px;">Khurram Nagar, Lucknow, UP 226022</span></p>
+          <p><i data-feather="clock" style="margin-right: 8px; width: 16px; height: 16px; vertical-align: text-bottom;"></i>Open Daily: 11:00 AM – 11:00 PM</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Join The Society</h4>
+          <p>Subscribe for exclusive event invitations and seasonal menu updates.</p>
+          <input type="email" placeholder="Email Address" class="newsletter-input" />
+          <button class="btn-gold" style="width: 100%;">Subscribe</button>
+        </div>
+
+        <div class="footer-col">
+          <h4>Social Proof</h4>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem;">
+             <img src="./public/coffee.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;" alt="grid1" />
+             <img src="./public/brunch.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;" alt="grid2" />
+             <img src="./public/hero.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px;" alt="grid3" />
+          </div>
+          <p class="text-gold" style="font-size: 1.5rem; font-weight: bold; color: var(--color-gold);">4.86 ★ <span style="font-size: 0.9rem; color: var(--color-text-muted); font-weight: normal;">Google Reviews</span></p>
+          <div class="social-links">
+            <a href="#"><i data-feather="camera" style="width: 20px; height: 20px;"></i></a>
+            <a href="#"><i data-feather="monitor" style="width: 20px; height: 20px;"></i></a>
+            <a href="#"><i data-feather="message-circle" style="width: 20px; height: 20px;"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
